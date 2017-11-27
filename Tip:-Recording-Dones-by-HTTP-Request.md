@@ -10,3 +10,5 @@ To create dones on behalf of users using an external client, you may consider in
 - [Basic Auth](https://github.com/WP-API/Basic-Auth)
 
 Either of these plugins will enable the REST API to accept authentication details in a request to authorize requests made on behalf of a user on your site.
+
+Dones endpoints are available on the `dones/v1` namespace. To see all available routes, navigate to [http://example.com/wp-json/dones/v1](http://example.com/wp-json/dones/v1), replacing `example.com` with the host name of your own site. Common endpoints include `dones/v1/dones` (retrieve, edit, and delete dones) and `dones/v1/tags` (retrieve latest tags).
