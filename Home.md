@@ -8,3 +8,4 @@ Welcome to the Dones wiki! Here you'll find common workflow tips and integration
 **Tips:**
 
 - [Private Site](https://github.com/aduth/dones/wiki/Tip:-Private-Site)
+- [Recording Dones by HTTP Request](https://github.com/aduth/dones/wiki/Tip:-Recording-Dones-by-HTTP-Request)
