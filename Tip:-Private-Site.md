@@ -1,6 +1,6 @@
 As a WordPress theme, Dones does not restrict your site's privacy. If you don't want your organization's recorded dones to be publicly available, you have a number of options to restrict your site's visibility.
 
-**Internal network:**
+**Internal network**
 
 If your company has its own internal network, you can host a WordPress instance that is accessible only to devices on the network, and not those from the internet. The following article describes how you can set up WordPress intranet site, using a Windows or Mac PC as a server:
 
